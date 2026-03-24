@@ -15,7 +15,7 @@ export default {
     /^@ellucian\//
   ],
   plugins: [
-    resolve(),
+    resolve({ extensions: ['.js', '.jsx'] }),
     commonjs(),
     babel({
       babelHelpers: 'bundled',

@@ -5,7 +5,8 @@ import { Popper, TextField, Tooltip, FormControl, FormControlLabel, RadioGroup, 
 import FA_FREE_ICONS from './fa-icons.free';
 import FAIcon from './FAIcon';
 
-// Filter FA_FREE_ICONS to only fa-regular prefix, extract name list once
+// Filter FA_FREE_ICONS to only fa-solid prefix, as it appears to be the most inclusive of icons available in the free sets.
+// If I can find a better source of metadata for the icons across the sets, I will update this for improved filtering based on the set configured.
 const faSolidIcons = FA_FREE_ICONS
     .filter(icon => icon.prefix === 'fa-solid')
     .map(icon => ({ name: icon.name, label: icon.label, search: icon.search }));

@@ -1,12 +1,13 @@
 {
   "name": "@oregon-tech-its/experience-icon-selector",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Icon selector component for Ellucian Experience extensions with Ellucian Path Design System and Font Awesome support",
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
   "files": ["dist"],
   "scripts": {
-    "build": "rollup -c"
+    "build": "rollup -c",
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "react": ">=17",
@@ -15,14 +16,8 @@
     "@ellucian/ds-icons": "*"
   },
   "devDependencies": {
-    "@babel/core": "^7.26.0",
-    "@babel/preset-env": "^7.26.0",
-    "@babel/preset-react": "^7.26.0",
-    "@rollup/plugin-babel": "^6.0.0",
-    "@rollup/plugin-commonjs": "^28.0.0",
-    "@rollup/plugin-node-resolve": "^16.0.0",
-    "rollup": "^4.0.0",
     "react": "19.0.3",
+    "react-dom": "19.0.3",
     "prop-types": "^15.8.1",
     "@ellucian/react-design-system": "https://cdn.elluciancloud.com/assets/EDS2/8.2.2/umd/path_design_system.tgz",
     "@ellucian/ds-icons": "https://cdn.elluciancloud.com/assets/EDS2/8.2.2/umd/path_design_system_icons.tgz"
